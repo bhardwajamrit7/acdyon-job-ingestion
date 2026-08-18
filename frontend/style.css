@@ -1,0 +1,67 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+    color: #17202a;
+}
+
+header {
+    padding: 32px;
+    background: #17202a;
+    color: white;
+}
+
+header h1 {
+    margin: 0 0 8px;
+}
+
+header p {
+    margin: 0 0 20px;
+}
+
+button {
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+#jobs {
+    display: grid;
+    gap: 16px;
+}
+
+.job {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.job h2 {
+    margin-top: 0;
+}
+
+.job .company {
+    font-weight: bold;
+}
+
+.job .meta {
+    color: #667085;
+    margin: 8px 0;
+}
+
+.job a {
+    display: inline-block;
+    margin-top: 12px;
+}

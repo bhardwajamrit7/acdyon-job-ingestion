@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACDYON Job Board</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Remote Jobs</h1>
+        <p>Jobs ingested from Remote OK</p>
+
+        <button id="refresh-btn">Refresh Jobs</button>
+
+        <p>
+            Source:
+            <a
+                href="https://remoteok.com"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Remote OK
+            </a>
+        </p>
+    </header>
+
+    <main>
+        <div id="status"></div>
+        <section id="jobs"></section>
+    </main>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
